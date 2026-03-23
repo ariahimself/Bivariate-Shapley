@@ -1,7 +1,13 @@
 # Bivariate Shapley
 
-Implementation of **"Explanations of Black-Box Models Based on Directional Feature Interactions"** (Masoomi et al., ICLR Spotlight 2022).
 
+Implementation of our spotlight [paper](https://openreview.net/forum?id=45Mr7LeKR9) at ICLR 2022:
+
+Aria Masoomi, Davin Hill, Zhonghui Xu, Craig P. Hersh, Edwin K. Silverman, Peter J. Castaldi, Stratis Ioannidis, and Jennifer Dy. “Explanations of Black-Box Models Based on Directional Feature Interactions.”
+
+<br />
+
+![Image](https://github.com/ariahimself/Bivariate-Shapley/blob/main/Figure1.jpg)
 
 ---
 
