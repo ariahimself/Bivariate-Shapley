@@ -13,7 +13,7 @@ Aria Masoomi, Davin Hill, Zhonghui Xu, Craig P. Hersh, Edwin K. Silverman, Peter
 
 ## What this is
 
-Standard feature-importance methods (SHAP, LIME) assign a single score to each feature in isolation.  This codebase extends that to a **d × d directed graph G**, where:
+Standard feature-importance methods (SHAP) assign a single score to each feature in isolation.  This codebase extends that to a **d × d directed graph G**, where:
 
 ```
 G[i, j] = Shapley value of feature i, conditioned on feature j being present
